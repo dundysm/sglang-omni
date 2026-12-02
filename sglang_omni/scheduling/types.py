@@ -124,6 +124,8 @@ class BeamSearchSettings:
     beam_width: int
     diversity_rate: float
     logit_rules: BeamLogitRules | None
+    length_penalty: float = 1.0
+    early_stopping: bool | Literal["never"] = False
 
 
 @dataclass(frozen=True, kw_only=True)
